@@ -60,9 +60,8 @@ password
 
 
 </form>
-
- <script>
-document.getElementById("photo").addEventListener("change", async function() {
+<script>
+document.getElementById("photo").addEventListener("change", async function(){
 
 let file = this.files[0];
 
@@ -80,10 +79,11 @@ let data = await response.json();
 document.getElementById("photo_url").value = data.secure_url;
 
 });
-</script> 
+  </script>
 </body>
 
 </html>
+
 
 
 
