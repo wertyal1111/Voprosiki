@@ -32,7 +32,8 @@ password
 <br>
 <div>
   <h4>ЗАГРУЗИ СВОЕ ФОТО</h4>
-<input type="file" name="photo_url" id="photo_url">
+<input type="file" id="photo">
+<input type="hidden" name="photo_url" id="photo_url">
 </div>
 <br>
 <div>
@@ -83,6 +84,7 @@ document.getElementById("photo_url").value = data.secure_url;
 </body>
 
 </html>
+
 
 
 
